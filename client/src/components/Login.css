@@ -1,0 +1,117 @@
+.login-shell {
+  min-height: 100vh;
+}
+
+.login-page {
+  min-height: 100vh;
+  padding: 24px 14px;
+  display: grid;
+  place-items: start center;
+}
+
+.login-container {
+  width: 100%;
+  max-width: 430px;
+  margin-top: 24px;
+  padding: 30px 26px;
+  background: #ffffff;
+  border: 1px solid #dce7f5;
+  border-radius: 18px;
+  box-shadow: 0 16px 36px rgba(11, 26, 49, 0.12);
+}
+
+.login-container h2 {
+  text-align: center;
+  color: #152b4c;
+  margin: 0 0 22px;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.login-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.login-container input {
+  padding: 12px 13px;
+  border: 1px solid #d4e0f0;
+  border-radius: 11px;
+  font-size: 15px;
+  transition: all 0.2s ease;
+  background: #fff;
+}
+
+.login-container input:focus {
+  outline: none;
+  border-color: #0ea5a5;
+  box-shadow: 0 0 0 3px rgba(14, 165, 165, 0.14);
+}
+
+.login-container input::placeholder {
+  color: #8a9ab0;
+}
+
+.login-container button {
+  padding: 12px;
+  background: linear-gradient(135deg, #0ea5a5 0%, #2563eb 100%);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 800;
+  border: none;
+  border-radius: 11px;
+  margin-top: 6px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.login-container button:hover {
+  transform: translateY(-1px);
+}
+
+.login-container button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.login-message {
+  color: #b42318;
+  text-align: center;
+  margin: 14px 0 0;
+  font-weight: 600;
+  font-size: 13px;
+  background: #fef2f2;
+  padding: 10px;
+  border-radius: 9px;
+  border: 1px solid #fecaca;
+}
+
+[data-theme='dark'] .login-container {
+  background: #111827;
+  border-color: #1f2937;
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.4);
+}
+
+[data-theme='dark'] .login-container h2 {
+  color: #e5e7eb;
+}
+
+[data-theme='dark'] .login-container input {
+  background: #0f172a;
+  border-color: #1f2937;
+  color: #e5e7eb;
+}
+
+[data-theme='dark'] .login-container input::placeholder {
+  color: #94a3b8;
+}
+
+[data-theme='dark'] .login-message {
+  background: rgba(244, 63, 94, 0.12);
+  border-color: rgba(244, 63, 94, 0.4);
+  color: #fca5a5;
+}
